@@ -6,19 +6,25 @@ const features = [
     title: "Intelligence",
     subtitle: "Scene smarts.",
     description: "Edit with AI features that build on Apple Intelligence. Final Cut Pro transforms video creation, from streamlining complex tasks to enhancing visuals.",
-    gradient: "radial-gradient(ellipse at 30% 50%, #4a1a6b 0%, #1a1a2e 60%, #0a0a0f 100%)"
+    gradient: "radial-gradient(ellipse at 30% 50%, #4a1a6b 0%, #1a1a2e 60%, #0a0a0f 100%)",
+    image: "https://images.unsplash.com/photo-1596483941348-cb6d15e0fd60?w=900&auto=format&fit=crop&q=80",
+    alt: "Camera operator watching the shot on an on-camera monitor"
   },
   {
     title: "Video Editing",
     subtitle: "Storytelling, simplified.",
     description: "Whether you're new to editing or a seasoned pro, Final Cut Pro makes it easy to move and trim clips, isolate without a green screen, and create captions.",
-    gradient: "radial-gradient(ellipse at 70% 50%, #1e3a5f 0%, #0d1b2a 60%, #0a0a0f 100%)"
+    gradient: "radial-gradient(ellipse at 70% 50%, #1e3a5f 0%, #0d1b2a 60%, #0a0a0f 100%)",
+    image: "https://images.unsplash.com/photo-1632187989763-c9c620420b4d?w=900&auto=format&fit=crop&q=80",
+    alt: "Film crew, lights and cameras on a warehouse set"
   },
   {
     title: "Sound Editing",
     subtitle: "Easier audio? That tracks.",
     description: "Get your audio sounding just right. With sound editing tools for cleaning up dialogue, customising soundtracks and adding pro‑level effects.",
-    gradient: "radial-gradient(ellipse at 50% 70%, #2d1f3d 0%, #1a1a2e 60%, #0a0a0f 100%)"
+    gradient: "radial-gradient(ellipse at 50% 70%, #2d1f3d 0%, #1a1a2e 60%, #0a0a0f 100%)",
+    image: "https://images.unsplash.com/photo-1762952805560-130ccc74c3fa?w=900&auto=format&fit=crop&q=80",
+    alt: "Digital mixing console glowing under blue light"
   }
 ];
 
@@ -77,7 +83,7 @@ export function Intelligence() {
                     {/* CSS-rendered UI mockup */}
                     <div className="absolute inset-0 p-3">
                       <div className="w-full h-[55%] bg-gradient-to-br from-white/5 to-white/[0.02] rounded-xl mb-2 flex items-center justify-center">
-                        <div className="w-[60%] h-[70%] rounded-lg bg-white/5 backdrop-blur" />
+                        <img src={feature.image} alt={feature.alt} className="w-[60%] h-[80%] rounded-lg object-cover" />
                       </div>
                       <div className="w-full h-[38%] bg-[#111113] rounded-xl p-2">
                         <div className="flex gap-1 h-full">

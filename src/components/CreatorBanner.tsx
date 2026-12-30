@@ -26,16 +26,18 @@ export function CreatorBanner() {
               {/* App icon grid */}
               <div className="grid grid-cols-3 gap-4 w-fit">
                 {[
-                  { name: "Final Cut Pro", colors: "from-[#9b59b6] to-[#6c3483]" },
-                  { name: "Logic Pro", colors: "from-[#2c3e50] to-[#3498db]" },
-                  { name: "Pixelmator", colors: "from-[#e74c3c] to-[#c0392b]" },
-                  { name: "Motion", colors: "from-[#8e44ad] to-[#6c3483]" },
-                  { name: "Compressor", colors: "from-[#27ae60] to-[#1e8449]" },
-                  { name: "MainStage", colors: "from-[#2980b9] to-[#1a5276]" },
+                  { name: "Final Cut Pro", colors: "from-[#9b59b6] to-[#6c3483]", icon: "M3 9h18v11H3zM3 9l2-5 4 1-2 4m2-3 4 1-2 3m2-3 4 1-2 3" },
+                  { name: "Logic Pro", colors: "from-[#2c3e50] to-[#3498db]", icon: "M4 10v4M8 6v12M12 3v18M16 7v10M20 10v4" },
+                  { name: "Pixelmator", colors: "from-[#e74c3c] to-[#c0392b]", icon: "M14 4l6 6L9 21H3v-6zM12 6l6 6" },
+                  { name: "Motion", colors: "from-[#8e44ad] to-[#6c3483]", icon: "M12 3l9 9-9 9-9-9zM12 8l4 4-4 4-4-4z" },
+                  { name: "Compressor", colors: "from-[#27ae60] to-[#1e8449]", icon: "M12 3v6m-3-3 3 3 3-3M12 21v-6m-3 3 3-3 3 3M4 12h16" },
+                  { name: "MainStage", colors: "from-[#2980b9] to-[#1a5276]", icon: "M3 5h18v14H3zM9 5v14M15 5v14M9 5v8M15 5v8" },
                 ].map((app) => (
                   <div key={app.name} className="group flex flex-col items-center gap-2">
                     <div className={`w-16 h-16 rounded-[14px] bg-gradient-to-br ${app.colors} shadow-lg group-hover:scale-110 transition-transform duration-300 flex items-center justify-center`}>
-                      <div className="w-5 h-5 bg-white/30 rounded-md" />
+                      <svg viewBox="0 0 24 24" fill="none" stroke="white" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" className="w-7 h-7 opacity-90" aria-hidden="true">
+                        <path d={app.icon} />
+                      </svg>
                     </div>
                     <span className="text-[11px] text-[#86868b] font-medium">{app.name}</span>
                   </div>

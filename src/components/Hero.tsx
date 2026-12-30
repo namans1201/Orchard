@@ -20,7 +20,8 @@ export function Hero() {
 
   // iPad comes in from the side
   const xIpad = useTransform(scrollYProgress, [0.1, 0.5], [120, 0]);
-  const opacityIpad = useTransform(scrollYProgress, [0.1, 0.35], [0, 1]);
+  // A function, because the range form is handed to a native scroll timeline that never finishes the fade
+  const opacityIpad = useTransform(() => Math.min(1, Math.max(0, (scrollYProgress.get() - 0.1) / 0.25)));
 
   // Staggered entrance animation
   const enterVariants = {
@@ -37,7 +38,7 @@ export function Hero() {
   };
 
   return (
-    <div ref={containerRef} className="relative h-[220vh] bg-black text-white pt-[96px] overflow-hidden">
+    <div ref={containerRef} className="relative h-[220vh] bg-black text-white pt-[96px] overflow-clip">
       <div className="sticky top-[96px] h-[calc(100vh-96px)] flex flex-col items-center overflow-hidden">
         
         {/* Header Text */}
@@ -109,7 +110,11 @@ export function Hero() {
                   {/* Preview area */}
                   <div className="absolute top-0 left-0 right-[30%] bottom-[35%] bg-gradient-to-br from-[#2c1a3d] via-[#1a1a2e] to-[#16213e] overflow-hidden">
                     <div className="absolute inset-0 flex items-center justify-center">
-                      <div className="w-[70%] h-[80%] rounded-lg overflow-hidden bg-gradient-to-tr from-[#e74c3c]/30 via-[#9b59b6]/30 to-[#3498db]/30 backdrop-blur" />
+                      <img
+                        src="https://images.unsplash.com/photo-1601506521793-dc748fc80b67?w=900&auto=format&fit=crop&q=80"
+                        alt="Camera operator lit in red against a deep blue background"
+                        className="w-[70%] h-[80%] rounded-lg object-cover"
+                      />
                     </div>
                   </div>
                   {/* Inspector panel */}
@@ -162,7 +167,13 @@ export function Hero() {
                 <div className="absolute top-1 left-1/2 -translate-x-1/2 w-2 h-2 rounded-full bg-[#333]" />
                 {/* iPad video editing content */}
                 <div className="absolute inset-0 bg-gradient-to-br from-[#1a1a2e] to-[#16213e]">
-                  <div className="absolute top-[10%] left-[10%] right-[10%] bottom-[40%] bg-gradient-to-tr from-[#e74c3c]/20 to-[#3498db]/20 rounded-lg" />
+                  <div className="absolute top-[10%] left-[10%] right-[10%] bottom-[45%] rounded-lg overflow-hidden">
+                    <img
+                      src="https://images.unsplash.com/photo-1485846234645-a62644f84728?w=600&auto=format&fit=crop&q=80"
+                      alt="Hands holding a film slate in the desert"
+                      className="w-full h-full object-cover"
+                    />
+                  </div>
                   <div className="absolute bottom-0 left-0 right-0 h-[40%] bg-[#111113] border-t border-white/10 p-1.5">
                     <div className="space-y-[3px] h-full">
                       <div className="h-[35%] flex gap-[2px]">

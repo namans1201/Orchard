@@ -1,15 +1,11 @@
-# apple-web - branch `dev`
+# Orchard: the `dev` look
 
-**This is the latest branch** (2026-05-24 13:57). An optimisation and polish pass
-over almost the entire page, plus two new components.
+A reworked version of the Orchard page, with editing-app mockups on gradient
+backgrounds, scroll reveals and a closing call to action.
 
 For the project overview, section list and setup, see the README on `main`.
 
 ## What this branch changes
-
-- 1 commit ahead, 1 commit behind `main`
-- 18 files changed, 732 insertions, 242 deletions
-- Commit: "Better optimization"
 
 ### New components
 
@@ -20,15 +16,8 @@ For the project overview, section list and setup, see the README on `main`.
 
 ### Substantially reworked
 
-| File | Lines changed |
-| --- | --- |
-| `src/components/Hero.tsx` | 198 |
-| `src/components/StickyScrollSection.tsx` | 132 |
-| `src/components/BentoTabs.tsx` | 97 |
-| `src/components/FAQAccordion.tsx` | 96 |
-| `src/components/Intelligence.tsx` | 94 |
-| `src/components/CreatorBanner.tsx` | 63 |
-| `src/index.css` | 30 |
+`Hero`, `StickyScrollSection`, `BentoTabs`, `FAQAccordion`, `Intelligence`,
+`CreatorBanner` and `index.css`.
 
 `HighlightsGallery`, `TransitionsGrid`, `IPadFeatures`, `SoundEditing`,
 `VideoEditing`, `Workflows` and `App.tsx` receive smaller adjustments, mostly to
@@ -36,12 +25,8 @@ wrap sections in the new scroll-reveal component.
 
 ## Status
 
-**Diverged from `main`, not merged.** This branch is 1 commit ahead and 1 behind,
-so neither branch contains the other. The scroll-reveal behaviour and the CTA band
-exist only here; `main` still shows the pre-optimisation presentation.
-
-To make this the visible version, merge `dev` into `main` and reconcile against
-the one commit `main` has that this branch lacks.
+`main` and `dev` are two looks for the same page, kept separate on purpose. The
+scroll reveals, the mockups and the closing call to action exist only here.
 
 ## Run
 

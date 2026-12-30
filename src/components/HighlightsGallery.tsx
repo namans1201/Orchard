@@ -5,7 +5,7 @@ const tabs: TabItem[] = [
     id: "video-creation",
     label: "Video Creation",
     description: "A complete video playground for editing, audio, motion graphics and colour grading.",
-    media: "https://images.unsplash.com/photo-1574717024653-61fd2cf6d44d?w=1600&auto=format&fit=crop&q=80",
+    media: "https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=1600&auto=format&fit=crop&q=80",
     gradient: "linear-gradient(135deg, #1a1a2e 0%, #302b63 50%, #24243e 100%)"
   },
   {
@@ -19,7 +19,7 @@ const tabs: TabItem[] = [
     id: "ai-features",
     label: "AI Features",
     description: "Harness Neural Engine capabilities for fast tracking and captioning.",
-    media: "https://images.unsplash.com/photo-1536240478700-b869070f9279?w=1600&auto=format&fit=crop&q=80",
+    media: "https://images.unsplash.com/photo-1596483941348-cb6d15e0fd60?w=1600&auto=format&fit=crop&q=80",
     gradient: "linear-gradient(135deg, #0d1117 0%, #21262d 50%, #30363d 100%)"
   },
   {

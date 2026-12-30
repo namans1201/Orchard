@@ -6,8 +6,8 @@ export interface ScrollItem {
   id: string;
   title: string;
   description: string;
-  media: string; // URL or gradient spec
-  gradient?: string; // CSS gradient fallback
+  media: string; // Photo URL
+  gradient: string; // Shown while the photo loads, or if it can't
 }
 
 interface Props {
@@ -101,23 +101,18 @@ export function StickyScrollSection({ headerTitle, headerSubtitle, headerDescrip
                     ? "opacity-100 z-10 scale-100" 
                     : "opacity-0 z-0 scale-[1.03]"
                 }`}
+                style={{ background: item.gradient }}
               >
-                {item.gradient ? (
-                  <div className="w-full h-full" style={{ background: item.gradient }} />
-                ) : (
-                  <img 
-                    src={item.media} 
-                    alt={item.title} 
-                    className="w-full h-full object-cover" 
-                    loading="lazy"
-                    onError={(e) => {
-                      // Fallback to a gradient if image fails
-                      const target = e.target as HTMLImageElement;
-                      target.style.display = 'none';
-                      target.parentElement!.style.background = 'linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%)';
-                    }}
-                  />
-                )}
+                <img 
+                  src={item.media} 
+                  alt={item.title} 
+                  className="w-full h-full object-cover" 
+                  loading="lazy"
+                  onError={(e) => {
+                    // Leaves the gradient behind it showing
+                    (e.target as HTMLImageElement).style.display = 'none';
+                  }}
+                />
               </div>
             ))}
             {/* Progress dots */}
@@ -138,17 +133,16 @@ export function StickyScrollSection({ headerTitle, headerSubtitle, headerDescrip
 
         {/* Mobile media (shown inline on mobile) */}
         <div className="lg:hidden w-full">
-          <div className="w-full aspect-[4/3] rounded-2xl overflow-hidden border border-white/[0.08] bg-[#1d1d1f]">
-            {items[activeIndex]?.gradient ? (
-              <div className="w-full h-full" style={{ background: items[activeIndex].gradient }} />
-            ) : (
-              <img 
-                src={items[activeIndex]?.media} 
-                alt={items[activeIndex]?.title}
-                className="w-full h-full object-cover"
-                loading="lazy"
-              />
-            )}
+          <div
+            className="w-full aspect-[4/3] rounded-2xl overflow-hidden border border-white/[0.08] bg-[#1d1d1f]"
+            style={{ background: items[activeIndex]?.gradient }}
+          >
+            <img 
+              src={items[activeIndex]?.media} 
+              alt={items[activeIndex]?.title}
+              className="w-full h-full object-cover"
+              loading="lazy"
+            />
           </div>
         </div>
       </div>

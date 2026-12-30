@@ -11,7 +11,7 @@ const items: ScrollItem[] = [
     id: "dynamic-titles",
     title: "Dynamic titles.",
     description: "Customise themed titles, lower thirds and bumpers to enhance your project.",
-    media: "https://images.unsplash.com/photo-1574717024653-61fd2cf6d44d?q=80&w=1600&auto=format&fit=crop"
+    media: "https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?q=80&w=1600&auto=format&fit=crop"
   },
   {
     id: "powerful-effects",
@@ -23,7 +23,7 @@ const items: ScrollItem[] = [
     id: "colour-grading",
     title: "Perfect your colour grading.",
     description: "Professional tools like colour curves, hue/saturation curves, a colour inspector with colour wheels and LUTs.",
-    media: "https://images.unsplash.com/photo-1510515152864-42938af573df?q=80&w=1600&auto=format&fit=crop"
+    media: "https://images.unsplash.com/photo-1609619385002-f40f1df9b7eb?q=80&w=1600&auto=format&fit=crop"
   }
 ];
 

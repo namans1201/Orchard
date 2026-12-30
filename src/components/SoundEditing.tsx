@@ -5,7 +5,7 @@ const items: ScrollItem[] = [
     id: "audio-tools",
     title: "Audio editing tools.",
     description: "Choose from a library of plug-ins for audio compression, EQ and more adventurous effects. Or export to a pro audio app like Logic Pro for advanced audio mixing.",
-    media: "https://images.unsplash.com/photo-1516280440504-63c6ea64e5df?q=80&w=1600&auto=format&fit=crop"
+    media: "https://images.unsplash.com/photo-1618609377864-68609b857e90?q=80&w=1600&auto=format&fit=crop"
   },
   {
     id: "voice-isolation",

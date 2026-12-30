@@ -11,7 +11,7 @@ const tabs: TabItem[] = [
     id: "transcript-search",
     label: "Transcript Search",
     description: "Find exactly what they said, exactly when they said it.",
-    media: "https://images.unsplash.com/photo-1510515152864-42938af573df?q=80&w=2670&auto=format&fit=crop"
+    media: "https://images.unsplash.com/photo-1589903308904-1010c2294adc?q=80&w=2670&auto=format&fit=crop"
   }
 ];
 

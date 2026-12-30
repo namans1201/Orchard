@@ -56,14 +56,11 @@ npm run build     # production build
 
 ## Branches
 
-| Branch | Head | Last commit | Relative to `main` | What it contains |
-| --- | --- | --- | --- | --- |
-| `main` (default) | `7edad01b` | 2026-05-24 13:33 | baseline | The 14-section page as originally built. |
-| `dev` | `7ba1eaad` | 2026-05-24 13:57 | 1 ahead, 1 behind | Latest. An optimisation and polish pass over almost the whole page: 18 files changed, 732 insertions, 242 deletions. Adds two new components, `CTABanner.tsx` (closing call-to-action band) and `FadeInOnScroll.tsx` (reusable intersection-observer reveal wrapper). Substantially reworks `Hero.tsx` (198 lines changed) and `StickyScrollSection.tsx` (132 lines), and touches `BentoTabs`, `FAQAccordion`, `Intelligence`, `CreatorBanner` and `index.css`. Commit: "Better optimization". |
+The two branches are two looks for the same page. They are kept separate on purpose.
 
-**Latest branch: `dev`**, 2026-05-24 13:57, roughly 24 minutes ahead of `main`.
+| Branch | What it looks like |
+| --- | --- |
+| `main` (default) | The original page. Photos fill the sections, and each one changes as you scroll through its text. |
+| `dev` | The reworked page. The hero and the Intelligence section show editing-app mockups on gradient backgrounds. It adds `CTABanner.tsx`, a closing call to action, and `FadeInOnScroll.tsx`, which reveals sections as they come into view. |
 
-`dev` and `main` have diverged rather than one simply following the other:
-`dev` is 1 commit ahead and 1 behind. The scroll-reveal work and the CTA band
-exist only on `dev`, so `main` is the older presentation. Merge `dev` into
-`main` if you want the default branch to show the optimised version.
+To see the other look, run `git switch dev`, then `npm install` and `npm run dev`.

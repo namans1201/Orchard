@@ -17,7 +17,7 @@ const items: ScrollItem[] = [
     id: "captions",
     title: "Automatic captions.",
     description: "By analysing spoken audio, Final Cut Pro creates captions with lightning-fast, accurate results.",
-    media: "https://images.unsplash.com/photo-1510515152864-42938af573df?q=80&w=1600&auto=format&fit=crop"
+    media: "https://images.unsplash.com/photo-1607112812619-182cb1c7bb61?q=80&w=1600&auto=format&fit=crop"
   }
 ];
 

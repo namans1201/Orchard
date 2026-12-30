@@ -6,13 +6,13 @@ const features = [
     title: "Intelligence",
     subtitle: "Scene smarts.",
     description: "Edit with AI features that build on Apple Intelligence. Final Cut Pro transforms video creation, from streamlining complex tasks to enhancing visuals.",
-    image: "https://images.unsplash.com/photo-1574717024653-61fd2cf6d44d?q=80&w=2670&auto=format&fit=crop"
+    image: "https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?q=80&w=2670&auto=format&fit=crop"
   },
   {
     title: "Video Editing",
     subtitle: "Storytelling, simplified.",
     description: "Whether you’re new to editing or a seasoned pro, Final Cut Pro makes it easy to move and trim clips, isolate without a green screen, and create captions.",
-    image: "https://images.unsplash.com/photo-1536240478700-b869070f9279?q=80&w=2670&auto=format&fit=crop"
+    image: "https://images.unsplash.com/photo-1551302175-952301267d19?q=80&w=2670&auto=format&fit=crop"
   },
   {
     title: "Sound Editing",

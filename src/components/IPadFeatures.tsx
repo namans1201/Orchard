@@ -11,13 +11,13 @@ const items: ScrollItem[] = [
     id: "touch-first",
     title: "Touch-first interface",
     description: "Navigate complex timelines with the tap of a finger and edit video right on set.",
-    media: "https://images.unsplash.com/photo-1536240478700-b869070f9279?q=80&w=1600&auto=format&fit=crop"
+    media: "https://images.unsplash.com/photo-1684717417905-a83656be349f?q=80&w=1600&auto=format&fit=crop"
   },
   {
     id: "apple-pencil",
     title: "Apple Pencil support",
     description: "Draw directly on top of video footage with Live Drawing, create custom titles, and make precision edits using hover in Final Cut Pro.",
-    media: "https://images.unsplash.com/photo-1510515152864-42938af573df?q=80&w=1600&auto=format&fit=crop"
+    media: "https://images.unsplash.com/photo-1714859100446-ed641aeea95c?q=80&w=1600&auto=format&fit=crop"
   }
 ];
 

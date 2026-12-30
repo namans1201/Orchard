@@ -22,7 +22,7 @@ export function Hero() {
   const yIpad = useTransform(scrollYProgress, [0, 0.5], [0, 40]);
 
   return (
-    <div ref={containerRef} className="relative h-[250vh] bg-black text-white pt-[96px] overflow-hidden">
+    <div ref={containerRef} className="relative h-[250vh] bg-black text-white pt-[96px] overflow-clip">
       <div className="sticky top-[96px] h-[calc(100vh-96px)] flex flex-col items-center overflow-hidden">
         
         {/* Header Text */}
@@ -74,7 +74,7 @@ export function Hero() {
           {/* Connected iPad overlay */}
           <motion.div 
             style={{ x: xIpad, y: yIpad }}
-            className="absolute -left-12 bottom-24 w-[350px] aspect-[4/3] bg-black border-8 border-[#444] rounded-2xl overflow-hidden shadow-2xl z-20"
+            className="absolute -left-2 md:-left-12 bottom-8 md:bottom-24 w-[200px] md:w-[350px] aspect-[4/3] bg-black border-8 border-[#444] rounded-2xl overflow-hidden shadow-2xl z-20"
           >
              <img 
                src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?q=80&w=1000&auto=format&fit=crop" 
